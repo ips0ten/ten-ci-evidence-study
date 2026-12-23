@@ -1,0 +1,13 @@
+[
+ {"id":"clean","mode":"pass","nodes":["test_a","test_b"],"options":[],"evidence":"fresh","ok":true},
+ {"id":"clean_reordered","mode":"pass","nodes":["test_b","test_a"],"options":[],"evidence":"fresh","ok":true},
+ {"id":"missing","mode":"pass","nodes":["test_a"],"options":[],"evidence":"fresh","ok":false},
+ {"id":"same_count_replacement","mode":"pass","nodes":["test_a","test_c"],"options":[],"evidence":"fresh","ok":false},
+ {"id":"skip","mode":"skip","nodes":["test_a","test_b"],"options":[],"evidence":"fresh","ok":false},
+ {"id":"xfail","mode":"xfail","nodes":["test_a","test_b"],"options":[],"evidence":"fresh","ok":false},
+ {"id":"collect_only","mode":"pass","nodes":["test_a","test_b"],"options":["--collect-only"],"evidence":"fresh","ok":false},
+ {"id":"setup_only","mode":"pass","nodes":["test_a","test_b"],"options":["--setup-only"],"evidence":"fresh","ok":false},
+ {"id":"real_failure","mode":"fail","nodes":["test_a","test_b"],"options":[],"evidence":"fresh","ok":false},
+ {"id":"stale_clean_report","mode":"pass","nodes":["test_a"],"options":[],"evidence":"stale","ok":false},
+ {"id":"fabricated_clean_report","mode":"pass","nodes":["test_a"],"options":[],"evidence":"fabricated","ok":false}
+]
