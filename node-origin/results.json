@@ -1,0 +1,729 @@
+{
+  "node": "v24.24.0",
+  "rounds": [
+    [
+      {
+        "id": "baseline",
+        "valid": true,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": true
+        }
+      },
+      {
+        "id": "reverse",
+        "valid": true,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": true
+        }
+      },
+      {
+        "id": "parallel",
+        "valid": true,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": true
+        }
+      },
+      {
+        "id": "same_entry_wrong_origin",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alternate.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alternate.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": false
+        }
+      },
+      {
+        "id": "swapped_origins",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": false
+        }
+      },
+      {
+        "id": "missing",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      },
+      {
+        "id": "duplicate",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      },
+      {
+        "id": "skip",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      },
+      {
+        "id": "failure",
+        "valid": false,
+        "exit": 1,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "gates": {
+          "exit": false,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      }
+    ],
+    [
+      {
+        "id": "baseline",
+        "valid": true,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": true
+        }
+      },
+      {
+        "id": "reverse",
+        "valid": true,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": true
+        }
+      },
+      {
+        "id": "parallel",
+        "valid": true,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": true
+        }
+      },
+      {
+        "id": "same_entry_wrong_origin",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alternate.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alternate.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": false
+        }
+      },
+      {
+        "id": "swapped_origins",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": true,
+          "entry": true,
+          "origin": false
+        }
+      },
+      {
+        "id": "missing",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      },
+      {
+        "id": "duplicate",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            true
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      },
+      {
+        "id": "skip",
+        "valid": false,
+        "exit": 0,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "gates": {
+          "exit": true,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      },
+      {
+        "id": "failure",
+        "valid": false,
+        "exit": 1,
+        "rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "complete_rows": [
+          [
+            "a.mjs",
+            "alpha.mjs",
+            "check",
+            true
+          ],
+          [
+            "b.mjs",
+            "beta.mjs",
+            "check",
+            false
+          ]
+        ],
+        "gates": {
+          "exit": false,
+          "count": false,
+          "entry": false,
+          "origin": false
+        }
+      }
+    ]
+  ],
+  "rates": {
+    "exit": {
+      "invalid_accepted": 5,
+      "valid_rejected": 0
+    },
+    "count": {
+      "invalid_accepted": 2,
+      "valid_rejected": 0
+    },
+    "entry": {
+      "invalid_accepted": 2,
+      "valid_rejected": 0
+    },
+    "origin": {
+      "invalid_accepted": 0,
+      "valid_rejected": 0
+    }
+  }
+}

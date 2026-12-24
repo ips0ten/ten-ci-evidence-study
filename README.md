@@ -73,6 +73,10 @@ Original recorded Test Doctor wheel SHA-256: `f027f582b755d58f027c58ab86008b99ee
 
 A successful replay checks these finite fixtures only. New runs write fresh directories and refresh Node environment metadata; use a disposable checkout and do not overwrite archived data. Wall durations, absolute paths and raw XML timestamps differ between runs.
 
+## Follow-up panel
+
+[Imported Node test-definition identity](node-origin/README.md) (24 December 2026): a separate 9-case, four-round synthetic experiment, not included in the original report totals.
+
 ## License and citation
 
 MIT applies to TEN-authored materials in this package; external frameworks, packages and documentation retain their own licenses and are linked, not vendored. See [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff). Company website: https://ten-studio.workspace-390700.chatgpt.site/

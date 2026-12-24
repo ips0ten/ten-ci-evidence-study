@@ -1,0 +1,14 @@
+{
+ "manifest":[["a.mjs","alpha.mjs","check"],["b.mjs","beta.mjs","check"]],
+ "cases":[
+ {"id":"baseline","valid":true,"a":["alpha"],"b":["beta"]},
+ {"id":"reverse","valid":true,"a":["alpha"],"b":["beta"],"reverse":true},
+ {"id":"parallel","valid":true,"a":["alpha"],"b":["beta"],"parallel":true},
+ {"id":"same_entry_wrong_origin","valid":false,"a":["alternate"],"b":["beta"]},
+ {"id":"swapped_origins","valid":false,"a":["beta"],"b":["alpha"]},
+ {"id":"missing","valid":false,"a":["alpha"],"b":[]},
+ {"id":"duplicate","valid":false,"a":["alpha","alpha"],"b":["beta"]},
+ {"id":"skip","valid":false,"a":["alpha"],"b":["beta"],"beta":"skip"},
+ {"id":"failure","valid":false,"a":["alpha"],"b":["beta"],"beta":"fail"}
+ ]
+}
