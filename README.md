@@ -23,7 +23,10 @@ Requires Python 3.12+.
 ```sh
 sha256sum -c SHA256SUMS
 python3 verify.py
+python3 -m unittest discover -s tests -v
 ```
+
+The verifier checks the exact frozen file, round, family and case inventory and keeps its validation checks active when Python is run with `-O` or `-OO`. The regression suite runs the actual entry point on pristine copies and intentionally missing, duplicated or inconsistent receipts. The checksum check remains separate and neither check establishes authenticity against a coordinated rewrite of the evidence and its checksums.
 
 The script recomputes gate decisions from the redacted XML, recorded actual exits and call ledgers, and both Node terminal-event representations. For the historical Doctor decision it uses the recorded actual CLI status/output, not a reimplementation or a new execution. It verifies the published XML hashes and verifies that redaction preserves the original digest-equality relationship. Original private receipts are not publicly byte-identical; see PROVENANCE.md.
 
