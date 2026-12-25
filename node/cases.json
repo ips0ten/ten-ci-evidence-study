@@ -1,0 +1,17 @@
+{
+ "expected":[["a.mjs","payments","accept"],["a.mjs","refunds","accept"],["b.mjs","payments","accept"]],
+ "cases":[
+ {"id":"baseline","valid":true,"a":[["payments","accept","pass"],["refunds","accept","pass"]],"b":[["payments","accept","pass"]]},
+ {"id":"reverse_order","valid":true,"a":[["refunds","accept","pass"],["payments","accept","pass"]],"b":[["payments","accept","pass"]],"reverse_files":true},
+ {"id":"parallel","valid":true,"a":[["payments","accept","pass"],["refunds","accept","pass"]],"b":[["payments","accept","pass"]],"parallel":true},
+ {"id":"missing","valid":false,"a":[["payments","accept","pass"]],"b":[["payments","accept","pass"]]},
+ {"id":"wrong_suite","valid":false,"a":[["payments","accept","pass"],["shipping","accept","pass"]],"b":[["payments","accept","pass"]]},
+ {"id":"wrong_file","valid":false,"a":[["payments","accept","pass"],["refunds","accept","pass"],["payments","accept","pass"]],"b":[]},
+ {"id":"duplicate_identity","valid":false,"a":[["payments","accept","pass"],["payments","accept","pass"]],"b":[["payments","accept","pass"]]},
+ {"id":"wrong_leaf","valid":false,"a":[["payments","accept","pass"],["refunds","reject","pass"]],"b":[["payments","accept","pass"]]},
+ {"id":"skip","valid":false,"a":[["payments","accept","pass"],["refunds","accept","skip"]],"b":[["payments","accept","pass"]]},
+ {"id":"todo","valid":false,"a":[["payments","accept","pass"],["refunds","accept","todo"]],"b":[["payments","accept","pass"]]},
+ {"id":"failure","valid":false,"a":[["payments","accept","pass"],["refunds","accept","fail"]],"b":[["payments","accept","pass"]]},
+ {"id":"only_filter","valid":false,"a":[["payments","accept","only"],["refunds","accept","pass"]],"b":[["payments","accept","pass"]],"only":true}
+ ]
+}

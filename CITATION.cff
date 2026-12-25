@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If using this technical note or its synthetic research code, cite this artifact and specify the version."
+title: "Test execution evidence across pytest and Node.js: paired evidence gates for closed test manifests"
+type: software
+authors:
+  - name: "TEN technical research program"
+version: "0.1.0"
+date-released: 2026-12-23
+license: MIT
+url: "https://ten-studio.workspace-390700.chatgpt.site/"
+abstract: "Exploratory AI-assisted technical note and reproducibility artifact for controlled synthetic evidence gates; not peer-reviewed."

@@ -1,0 +1,11 @@
+[
+ {"id":"valid_clean","nodes":["test_a","test_b"],"mode":"pass","stage":"native","truth":true},
+ {"id":"valid_normalized","nodes":["test_a","test_b"],"mode":"pass","stage":"normalized_before","truth":true},
+ {"id":"missing_native","nodes":["test_a"],"mode":"pass","stage":"native","truth":false},
+ {"id":"missing_before","nodes":["test_a"],"mode":"pass","stage":"substitute_before","truth":false},
+ {"id":"replacement_native","nodes":["test_a","test_c"],"mode":"pass","stage":"native","truth":false},
+ {"id":"replacement_before","nodes":["test_a","test_c"],"mode":"pass","stage":"substitute_before","truth":false},
+ {"id":"skip_native","nodes":["test_a","test_b"],"mode":"skip","stage":"native","truth":false},
+ {"id":"skip_before","nodes":["test_a","test_b"],"mode":"skip","stage":"substitute_before","truth":false},
+ {"id":"missing_after","nodes":["test_a"],"mode":"pass","stage":"substitute_after","truth":false}
+]
